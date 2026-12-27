@@ -62,3 +62,4 @@ Build one project template with your track names, buses, and export settings, an
 Samplitude and Music Studio are trademarks of Magix Software GmbH. This page is an independent write up and is not affiliated with or endorsed by the vendor. Feature behavior may differ between builds.
 
 <!-- m:1a94536099 -->
+
